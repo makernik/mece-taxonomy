@@ -8,7 +8,7 @@ It is for one classification or status field at a time: a ServiceNow category, a
 
 There is no hosted app and no account. The agent you already use does the work.
 
-Apache License 2.0. Copyright 2026 Nik Chaphalkar. See [LICENSE](LICENSE).
+Apache License 2.0. Copyright 2026 Nik Chaphalkar. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
 ## Install
 
