@@ -1,0 +1,11 @@
+source_system,source_value,target_id,match_type,note
+catalog,strawberry jam,10000217,exact,Baseline mapped this literal.
+catalog,jam,10000217,exact,Baseline mapped this literal.
+catalog,marmalade,10000217,exact,Baseline mapped this literal.
+catalog,fresh milk,10000025,exact,Baseline mapped this literal.
+catalog,whole milk,10000025,exact,Baseline mapped this literal.
+catalog,milk,10000025,exact,Baseline mapped this literal.
+catalog,cooked ham,10009999,exact,Baseline mapped this literal.
+catalog,ham,10009999,exact,Baseline mapped this literal.
+catalog,electric oven,10001950,exact,Baseline mapped this literal.
+catalog,oven,10001950,exact,Baseline mapped this literal.

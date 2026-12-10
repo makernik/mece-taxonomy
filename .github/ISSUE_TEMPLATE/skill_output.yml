@@ -1,0 +1,38 @@
+name: Skill output
+description: A reply did not follow the skill, or a brief produced a taxonomy you cannot defend.
+title: ""
+body:
+  - type: textarea
+    id: brief
+    attributes:
+      label: Brief
+      description: Paste the message you gave the agent. Take out anything confidential.
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode you expected
+      options:
+        - Decide
+        - Anchor
+        - Diagnose
+        - Rationalise
+        - Validate
+        - Draft
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: reply
+    attributes:
+      label: What the reply did
+      description: Name the missing section, the wrong flag, the overlap it failed to name, or paste the reply.
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent
+      description: For example Cursor, Claude Code, Claude.ai, Codex, Copilot, or Gemini CLI.
+      placeholder: Claude Code

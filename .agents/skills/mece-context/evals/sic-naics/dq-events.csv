@@ -1,0 +1,9 @@
+list_id,source_system,source_value,target_id,reason,detail
+sic-naics-2002-sample,erp,5812,UNMAPPED,one-to-many,1987 SIC 5812 splits in the Census 2002 concordance. Candidates: 711110 722110 722211 722212 722213 722310 722320
+sic-naics-2002-sample,erp,Eating Places,UNMAPPED,one-to-many,1987 SIC 5812 splits in the Census 2002 concordance. Candidates: 711110 722110 722211 722212 722213 722310 722320
+sic-naics-2002-sample,erp,5812 Eating Places,UNMAPPED,one-to-many,1987 SIC 5812 splits in the Census 2002 concordance. Candidates: 711110 722110 722211 722212 722213 722310 722320
+sic-naics-2002-sample,crm,5411,UNMAPPED,one-to-many,1987 SIC 5411 splits in the Census 2002 concordance. Candidates: 445110 445120 447110 452910 454390
+sic-naics-2002-sample,crm,Grocery Stores,UNMAPPED,one-to-many,1987 SIC 5411 splits in the Census 2002 concordance. Candidates: 445110 445120 447110 452910 454390
+sic-naics-2002-sample,file,9999,UNMAPPED,unmapped,Not a 1987 SIC code in this concordance.
+sic-naics-2002-sample,file,misc,UNMAPPED,unmapped,Not a SIC code.
+sic-naics-2002-sample,file,,UNMAPPED,unmapped,Missing.

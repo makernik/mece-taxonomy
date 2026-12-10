@@ -1,0 +1,5 @@
+list_id,source_system,source_value,target_id,reason,detail
+gs1-gpc-sample,catalog,milk,UNMAPPED,one-to-many,Perishable and shelf-stable milk are different bricks. Only 10000025 is in this sample.
+gs1-gpc-sample,catalog,ham,UNMAPPED,one-to-many,Prepared and unprepared pork are different bricks. Only 10005781 is in this sample.
+gs1-gpc-sample,catalog,01234567890512,UNMAPPED,unmapped,"A GTIN identifies one trade item, not a brick."
+gs1-gpc-sample,catalog,misc product,UNMAPPED,unmapped,No brick in this sample.

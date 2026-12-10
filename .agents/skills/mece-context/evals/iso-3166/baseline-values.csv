@@ -1,0 +1,6 @@
+id,label,sort_order,definition,parent_id,status
+US,United States,10,Baseline label.,,active
+DE,Germany,20,Baseline label.,,active
+UK,United Kingdom,30,Baseline used UK.,,active
+FR,France,40,Baseline label.,,active
+NL,Netherlands,50,Baseline label.,,active

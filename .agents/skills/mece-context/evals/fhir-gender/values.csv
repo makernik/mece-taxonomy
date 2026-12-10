@@ -1,0 +1,6 @@
+id,label,sort_order,definition,parent_id,status
+male,Male,10,Male as recorded for administration. FHIR code male. Not a gender-identity list.,,active
+female,Female,20,Female as recorded for administration. FHIR code female. Not a gender-identity list.,,active
+other,Other,30,Administrative other. Gender-identity detail is not in this value set.,,active
+unknown,Unknown,40,Administrative unknown. A missing literal is not this value.,,active
+UNMAPPED,Unmapped,9000,No target in this list. Do not guess.,,active

@@ -1,0 +1,5 @@
+list_id,source_system,source_value,target_id,reason,detail
+iso-4217-sample,ledger,$,UNMAPPED,unmapped,The dollar sign is shared by USD and other currencies. Only USD is in this sample.
+iso-4217-sample,ledger,pound,UNMAPPED,unmapped,Pound is shared by GBP and other currencies. Only GBP is in this sample.
+iso-4217-sample,ledger,BTC,UNMAPPED,unmapped,Not an ISO 4217 alphabetic code.
+iso-4217-sample,ledger,,UNMAPPED,unmapped,Missing.

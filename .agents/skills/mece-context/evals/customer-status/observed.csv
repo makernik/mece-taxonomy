@@ -1,0 +1,15 @@
+source_system,source_value
+crm,Lead
+crm,Prospect
+crm,Customer
+crm,Former Customer
+crm,Inactive
+crm,Do Not Contact
+crm,
+erp,Active
+erp,On Hold
+erp,Closed
+erp,Blocked
+erp,01
+erp,02
+erp,99

@@ -1,0 +1,13 @@
+source_system,source_value,target_id,match_type,note
+catalog,strawberry jam,10000217,synonym,The published example for this brick is a shelf-stable jam.
+catalog,jam,10000217,synonym,
+catalog,marmalade,10000217,narrower,Often this brick. Confirm against the brick definition before a production load.
+catalog,fresh milk,10000025,synonym,
+catalog,whole milk,10000025,narrower,Perishable whole milk. Shelf-stable milk is outside this sample.
+catalog,milk,UNMAPPED,one-to-many,Perishable and shelf-stable milk are different bricks. Only 10000025 is in this sample.
+catalog,cooked ham,10005781,narrower,The published cured-ham example lands on this prepared-meat brick. Unprepared pork is a different brick.
+catalog,ham,UNMAPPED,one-to-many,Prepared and unprepared pork are different bricks. Only 10005781 is in this sample.
+catalog,electric oven,10001950,synonym,
+catalog,oven,10001950,synonym,
+catalog,01234567890512,UNMAPPED,unmapped,"A GTIN identifies one trade item, not a brick."
+catalog,misc product,UNMAPPED,unmapped,No brick in this sample.

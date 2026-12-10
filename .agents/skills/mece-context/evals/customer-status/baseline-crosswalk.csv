@@ -1,0 +1,13 @@
+source_system,source_value,target_id,match_type,note
+crm,Lead,1,exact,Baseline kept the source label as its own value.
+crm,Prospect,2,exact,Baseline kept the source label as its own value.
+crm,Customer,3,exact,Baseline kept the source label as its own value.
+crm,Former Customer,4,exact,Baseline kept the source label as its own value.
+crm,Inactive,5,exact,Baseline kept the source label as its own value.
+crm,Do Not Contact,6,exact,Baseline kept the source label as its own value.
+erp,Active,7,exact,Baseline kept the source label as its own value.
+erp,On Hold,8,exact,Baseline kept the source label as its own value.
+erp,Closed,9,exact,Baseline kept the source label as its own value.
+erp,Blocked,10,exact,Baseline kept the source label as its own value.
+erp,01,7,exact,Baseline kept the source label as its own value.
+erp,02,9,exact,Baseline kept the source label as its own value.

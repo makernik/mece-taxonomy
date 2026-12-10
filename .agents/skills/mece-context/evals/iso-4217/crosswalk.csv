@@ -1,0 +1,22 @@
+source_system,source_value,target_id,match_type,note
+ledger,USD,USD,exact,
+ledger,US$,USD,synonym,Dollar sign qualified with US.
+ledger,US Dollar,USD,synonym,
+ledger,840,USD,synonym,ISO 4217 numeric.
+ledger,EUR,EUR,exact,
+ledger,€,EUR,synonym,Euro sign.
+ledger,Euro,EUR,synonym,
+ledger,978,EUR,synonym,ISO 4217 numeric.
+ledger,GBP,GBP,exact,
+ledger,UKP,GBP,synonym,Not an ISO 4217 code. Common stand-in for GBP.
+ledger,826,GBP,synonym,ISO 4217 numeric.
+ledger,JPY,JPY,exact,
+ledger,yen,JPY,synonym,
+ledger,¥,JPY,synonym,Yen sign.
+ledger,392,JPY,synonym,ISO 4217 numeric.
+ledger,XXX,XXX,exact,
+ledger,999,XXX,synonym,ISO 4217 numeric for no currency.
+ledger,$,UNMAPPED,unmapped,The dollar sign is shared by USD and other currencies. Only USD is in this sample.
+ledger,pound,UNMAPPED,unmapped,Pound is shared by GBP and other currencies. Only GBP is in this sample.
+ledger,BTC,UNMAPPED,unmapped,Not an ISO 4217 alphabetic code.
+ledger,,UNMAPPED,unmapped,Missing.

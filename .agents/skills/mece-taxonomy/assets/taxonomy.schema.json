@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MECE taxonomy field",
+  "description": "Taxonomy document emitted when the user asks for JSON. version is the document version, not the skill version. Ids are unique. A child's parent equals its parent id. Top-level parent is null. Flat documents have empty children arrays. Nested documents have at least one child somewhere in the tree. Those tree rules are part of validity together with this schema.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["field_name", "field_type", "structure", "version", "generated", "values"],
+  "properties": {
+    "field_name": { "type": "string", "minLength": 1 },
+    "field_type": { "enum": ["dropdown", "boolean", "tri-state", "radio"] },
+    "structure": { "enum": ["flat", "nested"] },
+    "version": { "type": "string", "minLength": 1 },
+    "generated": { "type": "string", "format": "date" },
+    "values": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "allOf": [
+          { "$ref": "#/$defs/node" },
+          { "properties": { "parent": { "type": "null" } } }
+        ]
+      }
+    }
+  },
+  "$defs": {
+    "node": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "label", "parent", "children"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "label": { "type": "string", "minLength": 1 },
+        "parent": { "type": ["string", "null"] },
+        "children": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/node" }
+        }
+      }
+    },
+    "flatNode": {
+      "allOf": [
+        { "$ref": "#/$defs/node" },
+        {
+          "properties": {
+            "parent": { "type": "null" },
+            "children": { "maxItems": 0 }
+          }
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": { "structure": { "const": "flat" } },
+        "required": ["structure"]
+      },
+      "then": {
+        "properties": {
+          "values": {
+            "items": { "$ref": "#/$defs/flatNode" }
+          }
+        }
+      }
+    }
+  ]
+}

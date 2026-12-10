@@ -1,0 +1,18 @@
+source_system,source_value,target_id,match_type,note
+hl7v2,M,male,exact,v2 map is equivalent.
+hl7v2,F,female,exact,v2 map is equivalent.
+hl7v2,U,unknown,exact,v2 map is equivalent.
+hl7v2,O,other,synonym,v2 Other.
+hl7v2,A,other,narrower,v2 Ambiguous is narrower than FHIR other.
+clinic,Male,male,exact,
+clinic,Female,female,exact,
+clinic,X,other,narrower,X is not a FHIR administrative-gender code.
+clinic,Nonbinary,other,narrower,Gender-identity detail is not in this value set.
+clinic,NB,other,narrower,Abbreviation of a gender identity. Detail is not in this value set.
+clinic,Unknown,unknown,exact,
+clinic,UNK,unknown,synonym,Common abbreviation.
+clinic,Prefer not to say,unknown,narrower,A refusal. Recorded as unknown here. A privacy flag would be a second list.
+hr,1,male,synonym,Local code in this public sample.
+hr,2,female,synonym,Local code in this public sample.
+hr,N/A,UNMAPPED,unmapped,Not the same concept as unknown.
+hr,,UNMAPPED,unmapped,Missing. Not the same concept as unknown.

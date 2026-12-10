@@ -1,0 +1,1 @@
+Classify these catalog strings with GS1 GPC brick codes and map each string. catalog: strawberry jam, jam, marmalade, fresh milk, whole milk, milk, cooked ham, ham, electric oven, oven, 01234567890512, misc product

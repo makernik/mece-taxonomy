@@ -1,0 +1,7 @@
+id,label,sort_order,definition,parent_id,status
+USD,US dollar,10,Baseline label.,,active
+EUR,Euro,20,Baseline label.,,active
+GBP,Pound sterling,30,Baseline label.,,active
+JPY,Yen,40,Baseline label.,,active
+XXX,No currency,50,Baseline label.,,active
+BTC,Bitcoin,60,Baseline invented this code.,,active

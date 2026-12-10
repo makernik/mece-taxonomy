@@ -1,0 +1,1 @@
+Standardize these administrative gender values to the FHIR administrative gender codes and map every raw value. hl7v2: M, F, U, O, A; clinic: Male, Female, X, Nonbinary, NB, Unknown, UNK, Prefer not to say; hr: 1, 2, N/A, (blank)

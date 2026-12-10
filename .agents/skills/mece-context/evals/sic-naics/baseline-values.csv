@@ -1,0 +1,15 @@
+id,label,sort_order,definition,parent_id,status
+711110,Theater Companies and Dinner Theaters,10,"Baseline NAICS label, vintages mixed.",,active
+722511,Full-Service Restaurants,20,"Baseline NAICS label, vintages mixed.",,active
+722513,Limited-Service Restaurants,30,"Baseline NAICS label, vintages mixed.",,active
+722514,"Cafeterias, Grill Buffets, and Buffets",40,"Baseline NAICS label, vintages mixed.",,active
+722515,Snack and Nonalcoholic Beverage Bars,50,"Baseline NAICS label, vintages mixed.",,active
+722310,Food Service Contractors,60,"Baseline NAICS label, vintages mixed.",,active
+722320,Caterers,70,"Baseline NAICS label, vintages mixed.",,active
+445110,Supermarkets and Other Grocery (except Convenience) Stores,80,"Baseline NAICS label, vintages mixed.",,active
+445131,Convenience Retailers,90,"Baseline NAICS label, vintages mixed.",,active
+457110,Gasoline Stations with Convenience Stores,100,"Baseline NAICS label, vintages mixed.",,active
+455211,Warehouse Clubs and Supercenters,110,"Baseline NAICS label, vintages mixed.",,active
+454390,Other Direct Selling Establishments,120,"Baseline NAICS label, vintages mixed.",,active
+541110,Offices of Lawyers,130,"Baseline NAICS label, vintages mixed.",,active
+334111,Electronic Computer Manufacturing,140,"Baseline NAICS label, vintages mixed.",,active

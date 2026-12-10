@@ -1,0 +1,15 @@
+source_system,source_value,target_id,match_type,note
+crm,Lead,prospect,many-to-one,Lead and prospect are different marketing stages. This list keeps one pre-customer value.
+crm,Prospect,prospect,exact,
+crm,Customer,active,synonym,
+crm,Former Customer,closed,synonym,
+crm,Inactive,UNMAPPED,one-to-many,Could be on hold or closed. The deprecated id inactive is not a target.
+crm,Do Not Contact,UNMAPPED,unmapped,Consent is a second list.
+crm,,UNMAPPED,unmapped,Missing.
+erp,Active,active,exact,
+erp,On Hold,on-hold,synonym,
+erp,Closed,closed,exact,
+erp,Blocked,UNMAPPED,unmapped,A credit block is a second list.
+erp,01,active,synonym,Local ERP code in this synthetic extract.
+erp,02,closed,synonym,Local ERP code in this synthetic extract.
+erp,99,UNMAPPED,unmapped,Unknown local code.

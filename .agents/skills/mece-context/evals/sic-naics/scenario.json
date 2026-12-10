@@ -1,0 +1,7 @@
+{
+  "id": "sic-naics",
+  "path": "business-rules",
+  "id_style": "short-code",
+  "list_id": "sic-naics-2002-sample",
+  "table_prefix": "sic2002"
+}

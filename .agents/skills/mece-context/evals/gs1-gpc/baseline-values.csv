@@ -1,0 +1,6 @@
+id,label,sort_order,definition,parent_id,status
+10000217,"Jams, jellies, and preserves",10,Baseline label.,,active
+10000025,Milk (perishable),20,Baseline label.,,active
+10009999,Ham,30,Baseline invented this brick.,,active
+10001950,Ovens,40,Baseline label.,,active
+OTHER,Other,50,Baseline residue under another id.,,active

@@ -1,0 +1,12 @@
+{
+  "field_name": "Access Request Type",
+  "field_type": "radio",
+  "structure": "flat",
+  "version": "1.0",
+  "generated": "2026-11-26",
+  "values": [
+    { "id": "01", "label": "New Access", "parent": null, "children": [] },
+    { "id": "02", "label": "Change Access", "parent": null, "children": [] },
+    { "id": "03", "label": "Remove Access", "parent": null, "children": [] }
+  ]
+}

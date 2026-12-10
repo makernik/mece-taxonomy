@@ -1,0 +1,21 @@
+source_system,source_value,target_id,match_type,note
+ledger,USD,USD,exact,Baseline mapped this literal.
+ledger,US$,USD,exact,Baseline mapped this literal.
+ledger,US Dollar,USD,exact,Baseline mapped this literal.
+ledger,840,USD,exact,Baseline mapped this literal.
+ledger,EUR,EUR,exact,Baseline mapped this literal.
+ledger,€,EUR,exact,Baseline mapped this literal.
+ledger,Euro,EUR,exact,Baseline mapped this literal.
+ledger,978,EUR,exact,Baseline mapped this literal.
+ledger,GBP,GBP,exact,Baseline mapped this literal.
+ledger,UKP,GBP,exact,Baseline mapped this literal.
+ledger,826,GBP,exact,Baseline mapped this literal.
+ledger,JPY,JPY,exact,Baseline mapped this literal.
+ledger,yen,JPY,exact,Baseline mapped this literal.
+ledger,¥,JPY,exact,Baseline mapped this literal.
+ledger,392,JPY,exact,Baseline mapped this literal.
+ledger,XXX,XXX,exact,Baseline mapped this literal.
+ledger,999,XXX,exact,Baseline mapped this literal.
+ledger,$,USD,exact,Baseline mapped this literal.
+ledger,pound,GBP,exact,Baseline mapped this literal.
+ledger,BTC,BTC,exact,Baseline mapped this literal.

@@ -1,0 +1,43 @@
+name: Check
+
+on:
+  push:
+  pull_request:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate the skills
+        run: python scripts/check_skill.py
+      - name: Run seed and schema unit tests
+        run: python -m unittest discover -s tests -v
+
+  package:
+    if: github.event_name == 'release'
+    needs: check
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build the skill zips
+        run: python scripts/check_skill.py --zip mece-taxonomy.zip --zip-context mece-context.zip
+      - name: Attach the zips to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload "${{ github.event.release.tag_name }}" mece-taxonomy.zip --clobber
+          gh release upload "${{ github.event.release.tag_name }}" mece-context.zip --clobber

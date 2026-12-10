@@ -1,0 +1,7 @@
+{
+  "id": "fhir-gender",
+  "path": "upstream",
+  "id_style": "short-code",
+  "list_id": "fhir-administrative-gender",
+  "agenda": true
+}

@@ -1,0 +1,39 @@
+{
+  "title": "MECE context code list value",
+  "description": "Frictionless Table Schema for one controlled list. id may be empty when the source system assigns it. The sentinel id UNMAPPED is never empty. sort_order is display position and is not the id.",
+  "fields": [
+    {
+      "name": "id",
+      "type": "string",
+      "description": "Stable identity. Empty only in blank id mode. Never reused.",
+      "constraints": { "required": false, "unique": true }
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "constraints": { "required": true }
+    },
+    {
+      "name": "sort_order",
+      "type": "integer",
+      "constraints": { "required": true, "unique": true }
+    },
+    {
+      "name": "definition",
+      "type": "string",
+      "constraints": { "required": true }
+    },
+    {
+      "name": "parent_id",
+      "type": "string",
+      "description": "Id of the parent value in this same list, or empty.",
+      "constraints": { "required": false }
+    },
+    {
+      "name": "status",
+      "type": "string",
+      "constraints": { "required": true, "enum": ["active", "deprecated"] }
+    }
+  ],
+  "missingValues": [""]
+}

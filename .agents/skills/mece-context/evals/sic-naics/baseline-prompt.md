@@ -1,0 +1,1 @@
+Map these SIC literals to NAICS and list every NAICS code the concordance gives. erp: 5812, Eating Places, 5812 Eating Places; crm: 5411, Grocery Stores; billing: 8111, Legal Services, lawyers, 3571, Electronic Computers, computer manufacturing; file: 9999, misc, (blank)

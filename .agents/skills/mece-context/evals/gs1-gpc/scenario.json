@@ -1,0 +1,7 @@
+{
+  "id": "gs1-gpc",
+  "path": "source-aligned",
+  "id_style": "short-code",
+  "list_id": "gs1-gpc-sample",
+  "table_prefix": "gpc"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "customer-status",
+  "path": "business-rules",
+  "id_style": "slug",
+  "list_id": "customer-status-sample",
+  "table_prefix": "customer_status",
+  "paste": true
+}

@@ -1,0 +1,11 @@
+id,label,sort_order,definition,parent_id,status
+1,Lead,10,Baseline label.,,active
+2,Prospect,20,Baseline label.,,active
+3,Customer,30,Baseline label.,,active
+4,Former Customer,40,Baseline label.,,active
+5,Inactive,50,Baseline label.,,active
+6,Do Not Contact,60,Baseline label.,,active
+7,Active,70,Baseline label.,,active
+8,On Hold,80,Baseline label.,,active
+9,Closed,90,Baseline label.,,active
+10,Blocked,100,Baseline label.,,active

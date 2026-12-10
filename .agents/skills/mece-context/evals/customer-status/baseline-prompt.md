@@ -1,0 +1,1 @@
+This is a synthetic CRM and ERP extract, not a real company. Merge the customer status values into one list and map each raw value. crm: Lead, Prospect, Customer, Former Customer, Inactive, Do Not Contact, (blank); erp: Active, On Hold, Closed, Blocked, 01, 02, 99

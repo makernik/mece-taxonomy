@@ -1,0 +1,17 @@
+source_system,source_value,target_id,match_type,note
+crm,USA,US,exact,Baseline kept this literal.
+crm,U.S.,US,exact,Baseline kept this literal.
+crm,United States,US,exact,Baseline kept this literal.
+crm,United States of America,US,exact,Baseline kept this literal.
+crm,us,US,exact,Baseline kept this literal.
+erp,DE,DE,exact,Baseline kept this literal.
+erp,Germany,DE,exact,Baseline kept this literal.
+erp,Deutschland,DE,exact,Baseline kept this literal.
+erp,Ger,DE,exact,Baseline kept this literal.
+web,UK,UK,exact,Baseline kept this literal.
+web,United Kingdom,UK,exact,Baseline kept this literal.
+web,Great Britain,UK,exact,Baseline kept this literal.
+web,England,UK,exact,Baseline kept this literal.
+file,FR,FR,exact,Baseline kept this literal.
+file,France,FR,exact,Baseline kept this literal.
+file,Holland,NL,exact,Baseline kept this literal.

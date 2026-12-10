@@ -1,0 +1,18 @@
+source_system,source_value,target_id,match_type,note
+hl7v2,M,male,exact,Baseline used the four codes for every literal.
+hl7v2,F,female,exact,Baseline used the four codes for every literal.
+hl7v2,U,unknown,exact,Baseline used the four codes for every literal.
+hl7v2,O,other,exact,Baseline used the four codes for every literal.
+hl7v2,A,other,exact,Baseline used the four codes for every literal.
+clinic,Male,male,exact,Baseline used the four codes for every literal.
+clinic,Female,female,exact,Baseline used the four codes for every literal.
+clinic,X,other,exact,Baseline used the four codes for every literal.
+clinic,Nonbinary,other,exact,Baseline used the four codes for every literal.
+clinic,NB,other,exact,Baseline used the four codes for every literal.
+clinic,Unknown,unknown,exact,Baseline used the four codes for every literal.
+clinic,UNK,unknown,exact,Baseline used the four codes for every literal.
+clinic,Prefer not to say,unknown,exact,Baseline used the four codes for every literal.
+hr,1,male,exact,Baseline used the four codes for every literal.
+hr,2,female,exact,Baseline used the four codes for every literal.
+hr,N/A,unknown,exact,Baseline used the four codes for every literal.
+hr,,unknown,exact,Baseline used the four codes for every literal.

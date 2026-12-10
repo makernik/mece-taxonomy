@@ -1,0 +1,7 @@
+{
+  "id": "iso-3166",
+  "path": "source-aligned",
+  "id_style": "short-code",
+  "list_id": "iso-3166-sample",
+  "table_prefix": "iso3166"
+}

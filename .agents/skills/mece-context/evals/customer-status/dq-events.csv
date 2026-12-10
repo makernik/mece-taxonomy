@@ -1,0 +1,6 @@
+list_id,source_system,source_value,target_id,reason,detail
+customer-status-sample,crm,Inactive,UNMAPPED,one-to-many,Could be on hold or closed. The deprecated id inactive is not a target.
+customer-status-sample,crm,Do Not Contact,UNMAPPED,unmapped,Consent is a second list.
+customer-status-sample,crm,,UNMAPPED,unmapped,Missing.
+customer-status-sample,erp,Blocked,UNMAPPED,unmapped,A credit block is a second list.
+customer-status-sample,erp,99,UNMAPPED,unmapped,Unknown local code.

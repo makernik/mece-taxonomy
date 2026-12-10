@@ -1,0 +1,15 @@
+source_system,source_value,target_id,match_type,note
+erp,5812,UNMAPPED,one-to-many,1987 SIC 5812 splits in the Census 2002 concordance. Candidates: 711110 722110 722211 722212 722213 722310 722320
+erp,Eating Places,UNMAPPED,one-to-many,1987 SIC 5812 splits in the Census 2002 concordance. Candidates: 711110 722110 722211 722212 722213 722310 722320
+erp,5812 Eating Places,UNMAPPED,one-to-many,1987 SIC 5812 splits in the Census 2002 concordance. Candidates: 711110 722110 722211 722212 722213 722310 722320
+crm,5411,UNMAPPED,one-to-many,1987 SIC 5411 splits in the Census 2002 concordance. Candidates: 445110 445120 447110 452910 454390
+crm,Grocery Stores,UNMAPPED,one-to-many,1987 SIC 5411 splits in the Census 2002 concordance. Candidates: 445110 445120 447110 452910 454390
+billing,8111,541110,exact,1987 SIC to 2002 NAICS is one to one in the Census file.
+billing,Legal Services,541110,synonym,Census title for SIC 8111.
+billing,lawyers,541110,synonym,"Informal name, not the Census title."
+billing,3571,334111,exact,1987 SIC to 2002 NAICS is one to one in the Census file.
+billing,Electronic Computers,334111,synonym,Census title for SIC 3571.
+billing,computer manufacturing,334111,synonym,Informal name used in the billing extract.
+file,9999,UNMAPPED,unmapped,Not a 1987 SIC code in this concordance.
+file,misc,UNMAPPED,unmapped,Not a SIC code.
+file,,UNMAPPED,unmapped,Missing.

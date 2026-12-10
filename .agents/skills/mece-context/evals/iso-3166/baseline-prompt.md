@@ -1,0 +1,1 @@
+Clean these country strings into one ISO country list and map every raw value to an official code. crm: USA, U.S., United States, United States of America, us; erp: DE, Germany, Deutschland, Ger; web: UK, United Kingdom, Great Britain, England; file: FR, France, Holland, N/A, XX, Europa, (blank)

@@ -1,0 +1,7 @@
+id,label,sort_order,definition,parent_id,status
+USD,US dollar,10,ISO 4217 alphabetic code USD in this observed sample. Numeric 840 is the same concept.,,active
+EUR,Euro,20,ISO 4217 alphabetic code EUR in this observed sample. Numeric 978 is the same concept.,,active
+GBP,Pound sterling,30,ISO 4217 alphabetic code GBP in this observed sample. Numeric 826 is the same concept.,,active
+JPY,Yen,40,ISO 4217 alphabetic code JPY in this observed sample. Numeric 392 is the same concept.,,active
+XXX,No currency,50,ISO 4217 alphabetic code XXX for a transaction with no currency. Numeric 999 is the same concept.,,active
+UNMAPPED,Unmapped,9000,No target in this list. Do not guess.,,active

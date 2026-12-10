@@ -1,0 +1,3 @@
+list_id,source_system,source_value,target_id,reason,detail
+fhir-administrative-gender,hr,N/A,UNMAPPED,unmapped,Not the same concept as unknown.
+fhir-administrative-gender,hr,,UNMAPPED,unmapped,Missing. Not the same concept as unknown.

@@ -1,0 +1,47 @@
+{
+  "title": "MECE context crosswalk mapping",
+  "description": "Frictionless Table Schema for the crosswalk. Each source_system and source_value pair appears once. target_id UNMAPPED is the residue.",
+  "fields": [
+    {
+      "name": "source_system",
+      "type": "string",
+      "constraints": { "required": true }
+    },
+    {
+      "name": "source_value",
+      "type": "string",
+      "description": "The literal as observed. Empty means a blank was observed.",
+      "constraints": { "required": false }
+    },
+    {
+      "name": "target_id",
+      "type": "string",
+      "description": "A value id, empty only in blank id mode, or UNMAPPED.",
+      "constraints": { "required": false }
+    },
+    {
+      "name": "match_type",
+      "type": "string",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "exact",
+          "synonym",
+          "broader",
+          "narrower",
+          "many-to-one",
+          "one-to-many",
+          "related",
+          "unmapped"
+        ]
+      }
+    },
+    {
+      "name": "note",
+      "type": "string",
+      "constraints": { "required": false }
+    }
+  ],
+  "primaryKey": ["source_system", "source_value"],
+  "missingValues": [""]
+}

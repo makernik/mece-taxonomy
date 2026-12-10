@@ -1,0 +1,5 @@
+id,label,sort_order,definition,parent_id,status
+male,Male,10,Baseline label.,,active
+female,Female,20,Baseline label.,,active
+other,Other,30,Baseline label.,,active
+unknown,Unknown,40,Baseline label.,,active

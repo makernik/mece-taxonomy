@@ -1,0 +1,116 @@
+{
+  "iso-3166": {
+    "skill": {
+      "coverage": true,
+      "unique_ids": true,
+      "unmapped": true,
+      "determinism": true,
+      "mece": true,
+      "package": true
+    },
+    "baseline": {
+      "coverage": false,
+      "unique_ids": true,
+      "unmapped": false,
+      "determinism": false,
+      "mece": false,
+      "package": true
+    },
+    "verdict": "skill"
+  },
+  "iso-4217": {
+    "skill": {
+      "coverage": true,
+      "unique_ids": true,
+      "unmapped": true,
+      "determinism": true,
+      "mece": true,
+      "package": true
+    },
+    "baseline": {
+      "coverage": false,
+      "unique_ids": true,
+      "unmapped": false,
+      "determinism": false,
+      "mece": false,
+      "package": false
+    },
+    "verdict": "skill"
+  },
+  "sic-naics": {
+    "skill": {
+      "coverage": true,
+      "unique_ids": true,
+      "unmapped": true,
+      "determinism": true,
+      "mece": true,
+      "package": true
+    },
+    "baseline": {
+      "coverage": false,
+      "unique_ids": true,
+      "unmapped": false,
+      "determinism": false,
+      "mece": false,
+      "package": false
+    },
+    "verdict": "not-clear"
+  },
+  "fhir-gender": {
+    "skill": {
+      "coverage": true,
+      "unique_ids": true,
+      "unmapped": true,
+      "determinism": true,
+      "mece": true,
+      "package": true
+    },
+    "baseline": {
+      "coverage": true,
+      "unique_ids": true,
+      "unmapped": false,
+      "determinism": true,
+      "mece": false,
+      "package": false
+    },
+    "verdict": "skill"
+  },
+  "gs1-gpc": {
+    "skill": {
+      "coverage": true,
+      "unique_ids": true,
+      "unmapped": true,
+      "determinism": true,
+      "mece": true,
+      "package": true
+    },
+    "baseline": {
+      "coverage": false,
+      "unique_ids": true,
+      "unmapped": false,
+      "determinism": false,
+      "mece": false,
+      "package": true
+    },
+    "verdict": "skill"
+  },
+  "customer-status": {
+    "skill": {
+      "coverage": true,
+      "unique_ids": true,
+      "unmapped": true,
+      "determinism": true,
+      "mece": true,
+      "package": true
+    },
+    "baseline": {
+      "coverage": false,
+      "unique_ids": true,
+      "unmapped": false,
+      "determinism": false,
+      "mece": false,
+      "package": false
+    },
+    "verdict": "skill"
+  }
+}

@@ -1,0 +1,16 @@
+id,label,sort_order,definition,parent_id,status
+334111,Electronic Computer Manufacturing,10,2002 NAICS code 334111 in this observed sample.,,active
+445110,Supermarkets and Other Grocery (except Convenience) Stores,20,2002 NAICS code 445110 in this observed sample.,,active
+445120,Convenience Stores,30,2002 NAICS code 445120 in this observed sample.,,active
+447110,Gasoline Stations with Convenience Stores,40,2002 NAICS code 447110 in this observed sample.,,active
+452910,Warehouse Clubs and Supercenters,50,2002 NAICS code 452910 in this observed sample.,,active
+454390,Other Direct Selling Establishments,60,2002 NAICS code 454390 in this observed sample.,,active
+541110,Offices of Lawyers,70,2002 NAICS code 541110 in this observed sample.,,active
+711110,Theater Companies and Dinner Theaters,80,2002 NAICS code 711110 in this observed sample.,,active
+722110,Full-Service Restaurants,90,2002 NAICS code 722110 in this observed sample.,,active
+722211,Limited-Service Restaurants,100,2002 NAICS code 722211 in this observed sample.,,active
+722212,Cafeterias,110,2002 NAICS code 722212 in this observed sample.,,active
+722213,Snack and Nonalcoholic Beverage Bars,120,2002 NAICS code 722213 in this observed sample.,,active
+722310,Food Service Contractors,130,2002 NAICS code 722310 in this observed sample.,,active
+722320,Caterers,140,2002 NAICS code 722320 in this observed sample.,,active
+UNMAPPED,Unmapped,9000,No target in this list. Do not guess.,,active

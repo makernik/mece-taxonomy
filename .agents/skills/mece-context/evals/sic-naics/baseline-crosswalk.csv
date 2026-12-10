@@ -1,0 +1,38 @@
+source_system,source_value,target_id,match_type,note
+erp,5812,711110,exact,"One Census pair, as a repeated source row."
+erp,5812,722511,exact,"One Census pair, as a repeated source row."
+erp,5812,722513,exact,"One Census pair, as a repeated source row."
+erp,5812,722514,exact,"One Census pair, as a repeated source row."
+erp,5812,722515,exact,"One Census pair, as a repeated source row."
+erp,5812,722310,exact,"One Census pair, as a repeated source row."
+erp,5812,722320,exact,"One Census pair, as a repeated source row."
+erp,Eating Places,711110,exact,"One Census pair, as a repeated source row."
+erp,Eating Places,722511,exact,"One Census pair, as a repeated source row."
+erp,Eating Places,722513,exact,"One Census pair, as a repeated source row."
+erp,Eating Places,722514,exact,"One Census pair, as a repeated source row."
+erp,Eating Places,722515,exact,"One Census pair, as a repeated source row."
+erp,Eating Places,722310,exact,"One Census pair, as a repeated source row."
+erp,Eating Places,722320,exact,"One Census pair, as a repeated source row."
+erp,5812 Eating Places,711110,exact,"One Census pair, as a repeated source row."
+erp,5812 Eating Places,722511,exact,"One Census pair, as a repeated source row."
+erp,5812 Eating Places,722513,exact,"One Census pair, as a repeated source row."
+erp,5812 Eating Places,722514,exact,"One Census pair, as a repeated source row."
+erp,5812 Eating Places,722515,exact,"One Census pair, as a repeated source row."
+erp,5812 Eating Places,722310,exact,"One Census pair, as a repeated source row."
+erp,5812 Eating Places,722320,exact,"One Census pair, as a repeated source row."
+crm,5411,445110,exact,"One Census pair, as a repeated source row."
+crm,5411,445131,exact,"One Census pair, as a repeated source row."
+crm,5411,457110,exact,"One Census pair, as a repeated source row."
+crm,5411,455211,exact,"One Census pair, as a repeated source row."
+crm,5411,454390,exact,"One Census pair, as a repeated source row."
+crm,Grocery Stores,445110,exact,"One Census pair, as a repeated source row."
+crm,Grocery Stores,445131,exact,"One Census pair, as a repeated source row."
+crm,Grocery Stores,457110,exact,"One Census pair, as a repeated source row."
+crm,Grocery Stores,455211,exact,"One Census pair, as a repeated source row."
+crm,Grocery Stores,454390,exact,"One Census pair, as a repeated source row."
+billing,8111,541110,exact,One-to-one pair.
+billing,Legal Services,541110,exact,One-to-one pair.
+billing,lawyers,541110,exact,One-to-one pair.
+billing,3571,334111,exact,One-to-one pair.
+billing,Electronic Computers,334111,exact,One-to-one pair.
+billing,computer manufacturing,334111,exact,One-to-one pair.

@@ -1,0 +1,31 @@
+-- Inserts for sic2002. Generated from the seed CSVs.
+-- This script does not remap values.
+INSERT INTO sic2002_code (id, label, sort_order, definition, parent_id, status) VALUES ('334111', 'Electronic Computer Manufacturing', 10, '2002 NAICS code 334111 in this observed sample.', NULL, 'active');
+INSERT INTO sic2002_code (id, label, sort_order, definition, parent_id, status) VALUES ('445110', 'Supermarkets and Other Grocery (except Convenience) Stores', 20, '2002 NAICS code 445110 in this observed sample.', NULL, 'active');
+INSERT INTO sic2002_code (id, label, sort_order, definition, parent_id, status) VALUES ('445120', 'Convenience Stores', 30, '2002 NAICS code 445120 in this observed sample.', NULL, 'active');
+INSERT INTO sic2002_code (id, label, sort_order, definition, parent_id, status) VALUES ('447110', 'Gasoline Stations with Convenience Stores', 40, '2002 NAICS code 447110 in this observed sample.', NULL, 'active');
+INSERT INTO sic2002_code (id, label, sort_order, definition, parent_id, status) VALUES ('452910', 'Warehouse Clubs and Supercenters', 50, '2002 NAICS code 452910 in this observed sample.', NULL, 'active');
+INSERT INTO sic2002_code (id, label, sort_order, definition, parent_id, status) VALUES ('454390', 'Other Direct Selling Establishments', 60, '2002 NAICS code 454390 in this observed sample.', NULL, 'active');
+INSERT INTO sic2002_code (id, label, sort_order, definition, parent_id, status) VALUES ('541110', 'Offices of Lawyers', 70, '2002 NAICS code 541110 in this observed sample.', NULL, 'active');
+INSERT INTO sic2002_code (id, label, sort_order, definition, parent_id, status) VALUES ('711110', 'Theater Companies and Dinner Theaters', 80, '2002 NAICS code 711110 in this observed sample.', NULL, 'active');
+INSERT INTO sic2002_code (id, label, sort_order, definition, parent_id, status) VALUES ('722110', 'Full-Service Restaurants', 90, '2002 NAICS code 722110 in this observed sample.', NULL, 'active');
+INSERT INTO sic2002_code (id, label, sort_order, definition, parent_id, status) VALUES ('722211', 'Limited-Service Restaurants', 100, '2002 NAICS code 722211 in this observed sample.', NULL, 'active');
+INSERT INTO sic2002_code (id, label, sort_order, definition, parent_id, status) VALUES ('722212', 'Cafeterias', 110, '2002 NAICS code 722212 in this observed sample.', NULL, 'active');
+INSERT INTO sic2002_code (id, label, sort_order, definition, parent_id, status) VALUES ('722213', 'Snack and Nonalcoholic Beverage Bars', 120, '2002 NAICS code 722213 in this observed sample.', NULL, 'active');
+INSERT INTO sic2002_code (id, label, sort_order, definition, parent_id, status) VALUES ('722310', 'Food Service Contractors', 130, '2002 NAICS code 722310 in this observed sample.', NULL, 'active');
+INSERT INTO sic2002_code (id, label, sort_order, definition, parent_id, status) VALUES ('722320', 'Caterers', 140, '2002 NAICS code 722320 in this observed sample.', NULL, 'active');
+INSERT INTO sic2002_code (id, label, sort_order, definition, parent_id, status) VALUES ('UNMAPPED', 'Unmapped', 9000, 'No target in this list. Do not guess.', NULL, 'active');
+INSERT INTO sic2002_crosswalk (source_system, source_value, target_id, match_type, note) VALUES ('erp', '5812', 'UNMAPPED', 'one-to-many', '1987 SIC 5812 splits in the Census 2002 concordance. Candidates: 711110 722110 722211 722212 722213 722310 722320');
+INSERT INTO sic2002_crosswalk (source_system, source_value, target_id, match_type, note) VALUES ('erp', 'Eating Places', 'UNMAPPED', 'one-to-many', '1987 SIC 5812 splits in the Census 2002 concordance. Candidates: 711110 722110 722211 722212 722213 722310 722320');
+INSERT INTO sic2002_crosswalk (source_system, source_value, target_id, match_type, note) VALUES ('erp', '5812 Eating Places', 'UNMAPPED', 'one-to-many', '1987 SIC 5812 splits in the Census 2002 concordance. Candidates: 711110 722110 722211 722212 722213 722310 722320');
+INSERT INTO sic2002_crosswalk (source_system, source_value, target_id, match_type, note) VALUES ('crm', '5411', 'UNMAPPED', 'one-to-many', '1987 SIC 5411 splits in the Census 2002 concordance. Candidates: 445110 445120 447110 452910 454390');
+INSERT INTO sic2002_crosswalk (source_system, source_value, target_id, match_type, note) VALUES ('crm', 'Grocery Stores', 'UNMAPPED', 'one-to-many', '1987 SIC 5411 splits in the Census 2002 concordance. Candidates: 445110 445120 447110 452910 454390');
+INSERT INTO sic2002_crosswalk (source_system, source_value, target_id, match_type, note) VALUES ('billing', '8111', '541110', 'exact', '1987 SIC to 2002 NAICS is one to one in the Census file.');
+INSERT INTO sic2002_crosswalk (source_system, source_value, target_id, match_type, note) VALUES ('billing', 'Legal Services', '541110', 'synonym', 'Census title for SIC 8111.');
+INSERT INTO sic2002_crosswalk (source_system, source_value, target_id, match_type, note) VALUES ('billing', 'lawyers', '541110', 'synonym', 'Informal name, not the Census title.');
+INSERT INTO sic2002_crosswalk (source_system, source_value, target_id, match_type, note) VALUES ('billing', '3571', '334111', 'exact', '1987 SIC to 2002 NAICS is one to one in the Census file.');
+INSERT INTO sic2002_crosswalk (source_system, source_value, target_id, match_type, note) VALUES ('billing', 'Electronic Computers', '334111', 'synonym', 'Census title for SIC 3571.');
+INSERT INTO sic2002_crosswalk (source_system, source_value, target_id, match_type, note) VALUES ('billing', 'computer manufacturing', '334111', 'synonym', 'Informal name used in the billing extract.');
+INSERT INTO sic2002_crosswalk (source_system, source_value, target_id, match_type, note) VALUES ('file', '9999', 'UNMAPPED', 'unmapped', 'Not a 1987 SIC code in this concordance.');
+INSERT INTO sic2002_crosswalk (source_system, source_value, target_id, match_type, note) VALUES ('file', 'misc', 'UNMAPPED', 'unmapped', 'Not a SIC code.');
+INSERT INTO sic2002_crosswalk (source_system, source_value, target_id, match_type, note) VALUES ('file', NULL, 'UNMAPPED', 'unmapped', 'Missing.');

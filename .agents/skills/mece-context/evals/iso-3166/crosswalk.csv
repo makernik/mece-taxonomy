@@ -1,0 +1,21 @@
+source_system,source_value,target_id,match_type,note
+crm,USA,US,synonym,Common abbreviation. The id is the alpha-2.
+crm,U.S.,US,synonym,Punctuated abbreviation.
+crm,United States,US,exact,
+crm,United States of America,US,synonym,Long name.
+crm,us,US,synonym,Letter case.
+erp,DE,DE,exact,
+erp,Germany,DE,synonym,
+erp,Deutschland,DE,synonym,German name.
+erp,Ger,DE,synonym,Abbreviation. Confirm it is not a city name.
+web,UK,GB,synonym,UK is exceptionally reserved. The alpha-2 id is GB.
+web,United Kingdom,GB,exact,
+web,Great Britain,GB,narrower,Great Britain omits Northern Ireland. This sample has no finer id.
+web,England,GB,narrower,England is one country of the United Kingdom. This sample has no finer id.
+file,FR,FR,exact,
+file,France,FR,synonym,
+file,Holland,NL,narrower,Holland is a region. The country id in this sample is NL.
+file,N/A,UNMAPPED,unmapped,Not a country.
+file,XX,UNMAPPED,unmapped,Not an assigned alpha-2 in this sample.
+file,Europa,UNMAPPED,unmapped,"A region, not a country in this list."
+file,,UNMAPPED,unmapped,Missing.

@@ -1,0 +1,40 @@
+{
+  "title": "MECE context data-quality event",
+  "description": "One row per unmapped literal, one-to-many literal, or failed check. A non-empty file does not by itself fail a build. That policy is local.",
+  "fields": [
+    {
+      "name": "list_id",
+      "type": "string",
+      "constraints": { "required": true }
+    },
+    {
+      "name": "source_system",
+      "type": "string",
+      "constraints": { "required": false }
+    },
+    {
+      "name": "source_value",
+      "type": "string",
+      "constraints": { "required": false }
+    },
+    {
+      "name": "target_id",
+      "type": "string",
+      "constraints": { "required": false }
+    },
+    {
+      "name": "reason",
+      "type": "string",
+      "constraints": {
+        "required": true,
+        "enum": ["unmapped", "one-to-many", "failed-check"]
+      }
+    },
+    {
+      "name": "detail",
+      "type": "string",
+      "constraints": { "required": true }
+    }
+  ],
+  "missingValues": [""]
+}

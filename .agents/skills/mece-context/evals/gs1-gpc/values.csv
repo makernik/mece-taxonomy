@@ -1,0 +1,8 @@
+id,label,sort_order,definition,parent_id,status
+50240100,"Meat and poultry, prepared or processed",10,"GPC class 50240100, parent of the pork brick in this observed sample.",,active
+10005781,"Pork, prepared or processed",20,GPC brick 10005781 for prepared or processed pork.,50240100,active
+10000025,Milk (perishable),30,GPC brick 10000025. Shelf-stable milk is a different brick and is not in this sample.,,active
+10000217,"Jams, jellies, and preserves",40,GPC brick 10000217. The published jam example uses this brick.,,active
+72010300,Major cooking appliances,50,GPC class 72010300. The published example sits under segment 72000000 and family 72010000.,,active
+10001950,Ovens,60,"GPC brick 10001950, child of class 72010300.",72010300,active
+UNMAPPED,Unmapped,9000,No target in this list. Do not guess.,,active

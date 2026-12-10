@@ -1,0 +1,18 @@
+source_system,source_value
+hl7v2,M
+hl7v2,F
+hl7v2,U
+hl7v2,O
+hl7v2,A
+clinic,Male
+clinic,Female
+clinic,X
+clinic,Nonbinary
+clinic,NB
+clinic,Unknown
+clinic,UNK
+clinic,Prefer not to say
+hr,1
+hr,2
+hr,N/A
+hr,

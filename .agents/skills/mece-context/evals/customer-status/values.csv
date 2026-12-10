@@ -1,0 +1,7 @@
+id,label,sort_order,definition,parent_id,status
+prospect,Prospect,10,A party that has not placed an order.,,active
+active,Active,20,A party we currently sell to.,,active
+on-hold,On hold,30,The commercial relationship is paused and expected to resume.,,active
+closed,Closed,40,The commercial relationship has ended.,,active
+inactive,Inactive,50,Retired id. Use closed. Do not reuse this id.,,deprecated
+UNMAPPED,Unmapped,9000,No target in this list. Do not guess.,,active
