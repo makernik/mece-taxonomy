@@ -4,7 +4,7 @@ A free [Agent Skill](https://agentskills.io) for business analysts and the peopl
 
 It is for one classification or status field at a time: a ServiceNow category, a Salesforce picklist, an SAP request type, an issue type, a status list. The reasoning is the product. A renamed list with no tradeoff is an incomplete answer.
 
-[mece-context](.agents/skills/mece-context/) is a sibling skill for reference data, master data, crosswalks, and an ontology that feeds an AI context layer. One business domain or data product per run. It does not replace the dropdown workshop above.
+**Beta:** [mece-context](.agents/skills/mece-context/) is a separate early skill (0.1.0) for reference data, master data, crosswalks, and an ontology that feeds an AI context layer. One business domain or data product per run. `mece-taxonomy` is the production skill and does not depend on it.
 
 There is no hosted app and no account. The agent you already use does the work.
 
@@ -12,9 +12,52 @@ Apache License 2.0. Copyright 2026 Nik Chaphalkar. See [LICENSE](LICENSE) and [N
 
 ## Install
 
-The skill folder is [`.agents/skills/mece-taxonomy`](.agents/skills/mece-taxonomy/). `name` in `SKILL.md` matches that folder. Opening this repository is enough for any agent that reads `.agents/skills/` in the project, including Cursor, Codex, Copilot, and Gemini CLI.
+Pick your tool. Each path installs the same skill, `mece-taxonomy`, from the latest release.
 
-For one person, across projects, copy the folder into that agent's skills directory:
+### Claude.ai
+
+1. Settings → Capabilities → turn on **Create and edit files** (labelled **Code execution and file creation** in older layouts).
+2. Download `mece-taxonomy.zip` from the [latest release](https://github.com/makernik/mece-taxonomy/releases/latest).
+3. Customize → Skills → **+** → upload the zip.
+
+On Team and Enterprise plans an owner can also provision the skill for the organization. Menu names move; the current steps are in [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+### Claude Code
+
+macOS or Linux:
+
+```bash
+mkdir -p ~/.claude/skills && curl -fsSL https://github.com/makernik/mece-taxonomy/releases/latest/download/mece-taxonomy.zip -o /tmp/mece-taxonomy.zip && unzip -oq /tmp/mece-taxonomy.zip -d ~/.claude/skills
+```
+
+Windows PowerShell:
+
+```powershell
+$z="$env:TEMP\mece-taxonomy.zip"; iwr https://github.com/makernik/mece-taxonomy/releases/latest/download/mece-taxonomy.zip -OutFile $z; Expand-Archive $z "$HOME\.claude\skills" -Force
+```
+
+Restart Claude Code. It now sees the skill in every project.
+
+### Cursor
+
+macOS or Linux:
+
+```bash
+mkdir -p ~/.cursor/skills && curl -fsSL https://github.com/makernik/mece-taxonomy/releases/latest/download/mece-taxonomy.zip -o /tmp/mece-taxonomy.zip && unzip -oq /tmp/mece-taxonomy.zip -d ~/.cursor/skills
+```
+
+Windows PowerShell:
+
+```powershell
+$z="$env:TEMP\mece-taxonomy.zip"; iwr https://github.com/makernik/mece-taxonomy/releases/latest/download/mece-taxonomy.zip -OutFile $z; Expand-Archive $z "$HOME\.cursor\skills" -Force
+```
+
+Restart Cursor.
+
+<details>
+<summary>Other tools, or working from a clone</summary>
+
+The skill folder is [`.agents/skills/mece-taxonomy`](.agents/skills/mece-taxonomy/). `name` in `SKILL.md` matches that folder. Opening a clone of this repository is enough for any agent that reads `.agents/skills/` in the project, including Cursor, Codex, Copilot, and Gemini CLI. Claude Code does not read `.agents/skills/`, so copy the folder into `.claude/skills/` for a single project.
 
 | Agent | Project folder | Personal folder |
 |---|---|---|
@@ -28,28 +71,11 @@ For one person, across projects, copy the folder into that agent's skills direct
 cp -R .agents/skills/mece-taxonomy ~/.claude/skills/mece-taxonomy
 ```
 
-Restart the agent after copying. Claude Code also reads `.claude/skills/mece-taxonomy` inside a single project.
-
-### Claude.ai
-
-Custom skills need code execution. Turn on **Code execution and file creation** under Settings → Capabilities. In the current settings layout that control is labelled **Create and edit files**. Then open Customize → Skills, choose **+**, and upload a zip.
-
-The zip has to open onto the skill folder. A `SKILL.md` sitting at the root of the zip is ignored.
-
-```bash
-python scripts/check_skill.py --zip mece-taxonomy.zip
-```
-
-The same archive, built by hand:
-
-```bash
-cd .agents/skills
-zip -r mece-taxonomy.zip mece-taxonomy
-```
-
-Upload belongs to your user. On Team and Enterprise plans an owner can also provision a skill for the organization. Menu names move; the current steps are in [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+To build the zip yourself, run `python scripts/check_skill.py --zip mece-taxonomy.zip`. The zip has to open onto the skill folder. A `SKILL.md` sitting at the root of the zip is ignored by Claude.ai.
 
 Publishing a GitHub Release runs the same zip build and attaches `mece-taxonomy.zip` to the release. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+</details>
 
 ## Use it
 
@@ -103,7 +129,7 @@ Flags you can set, all optional: hierarchy (`flat`, `nested`, or `either`), audi
 ## Layout
 
 ```text
-.agents/skills/mece-context/     sibling for reference data and crosswalks
+.agents/skills/mece-context/     beta skill for reference data and crosswalks
 .agents/skills/mece-taxonomy/
   SKILL.md                     steps the agent follows
   references/rubric.md         four rules and the checklist

@@ -39,7 +39,7 @@ Use what they already gave. Ask only for a missing piece that blocks a useful an
 
 If values and domain are both empty, ask for at least one. Do not invent a taxonomy from nothing. Do not write options or a decision note until one of them is present.
 
-If the domain is missing or only a few words, generate anyway and say the exhaustiveness check is limited. You may ask one domain question after the reply. Do not wait for the answer. If they already said they have no more context, do not ask.
+If the domain is missing or only a few words, generate anyway and say the exhaustiveness check is limited. State the domain you assumed in one line. Ask one domain question after the reply only when the answer would change the recommendation, for example when a missing scenario could decide between two options. Otherwise keep the assumption and carry on, especially when this skill fires inside a larger task. Do not wait for the answer. If they already said they have no more context, do not ask.
 
 Infer a short field name when they did not give one, and mark it as inferred. Use "Unnamed Field" only when the brief supports no name. Do not stop to ask for a name.
 
