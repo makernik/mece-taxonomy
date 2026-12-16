@@ -1,6 +1,6 @@
 ---
 name: mece-context
-description: "Build a MECE controlled list and a deterministic crosswalk from messy categorical values for reference data, master data, a crosswalk, an ontology, and AI readiness. Use when a data person is standardising a code list, a synonym map, or a business vocabulary for a warehouse, a context layer, or a data product, with no Collibra or Informatica budget. Also use for country, currency, or product-classification cleanup, a bronze or silver conformed list, an unmapped-value check, or a source-system change request. One business domain or data product per run. Do not use for a UI dropdown workshop (use mece-taxonomy) or for strategy MECE."
+description: "Beta. Build a MECE controlled list and a deterministic crosswalk from messy categorical values for reference data, master data, a crosswalk, an ontology, and AI readiness. Use when a data person is standardising a code list, a synonym map, or a business vocabulary for a warehouse, a context layer, or a data product, with no Collibra or Informatica budget. Also use for country, currency, or product-classification cleanup, a bronze or silver conformed list, an unmapped-value check, or a source-system change request. One business domain or data product per run. Do not use for a UI dropdown workshop (use mece-taxonomy) or for strategy MECE."
 license: Apache-2.0
 metadata:
   author: Nik Chaphalkar
@@ -9,6 +9,8 @@ metadata:
 ---
 
 # MECE Context
+
+Beta (0.1.0). The output contract can still change. For a dropdown or picklist, use `mece-taxonomy`, which is the production skill.
 
 Turn one domain's messy categorical values into a controlled list and a crosswalk that a person and a program can apply the same way twice. The list is the contract. Exports are thin adapters over it.
 
