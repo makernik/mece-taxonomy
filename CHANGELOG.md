@@ -2,13 +2,13 @@
 
 All notable changes to this skill are documented here. The version matches `metadata.version` in `SKILL.md`.
 
-## Unreleased
+## Released
 
 - README install section rewritten: Claude.ai zip steps first, then one copy-paste block per tool for Claude Code and Cursor (macOS, Linux, and Windows PowerShell). Other tools moved into a collapsed section.
 - `mece-taxonomy` asks its one domain question only when the answer would change the recommendation. Otherwise it states the assumed domain and carries on.
 - `mece-context` is labelled beta in the README and in its own description. `mece-taxonomy` is the production skill.
 
-## 1.0.0 - 2026-11-26
+## 1.0.0 - 2026-12-15
 
 First public release. The unpublished working copy was 0.1.0. 1.0.0 is the first version whose output contract is stable enough to publish: modes, flags, checklist words, the decision note, and the taxonomy JSON document.
 
